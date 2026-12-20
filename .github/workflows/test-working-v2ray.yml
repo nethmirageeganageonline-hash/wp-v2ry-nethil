@@ -1,0 +1,49 @@
+name: Test working V2Ray TLS (sing-box)
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: test-v2ray-working
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download sing-box
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          URL=$(curl -fsSL -H "Authorization: Bearer ${GH_TOKEN}" https://api.github.com/repos/SagerNet/sing-box/releases/latest | jq -r '[.assets[].browser_download_url | select(test("linux-amd64\\.tar\\.gz$"))][0]')
+          echo "Downloading $URL"
+          curl -fsSL "$URL" -o /tmp/sb.tar.gz
+          mkdir -p /tmp/sb
+          tar -xzf /tmp/sb.tar.gz -C /tmp/sb --strip-components=1
+          chmod +x /tmp/sb/sing-box
+          /tmp/sb/sing-box version
+
+      - name: Test and build lists
+        env:
+          SB_BIN: /tmp/sb/sing-box
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: python3 scripts/v2ray.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "V2Ray lists $(date -u +%F-%H%M)"
+            git pull --rebase -X theirs origin main || true
+            git push
+          fi
