@@ -1,5 +1,5 @@
 {
- "candidates": 5101,
+ "candidates": 5139,
  "kept": 3,
  "note": "",
  "published": 200,
@@ -37,7 +37,7 @@
    "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/vless.txt"
   },
   {
-   "new": 3567,
+   "new": 3605,
    "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/vmess.txt"
   },
   {
@@ -59,6 +59,6 @@
  ],
  "tested": 4000,
  "title": "V2Ray TLS (sing-box), SNI whatsapp.net",
- "updated": "2026-12-20 19:17 UTC",
- "working": 2204
+ "updated": "2026-12-20 19:33 UTC",
+ "working": 2151
 }
