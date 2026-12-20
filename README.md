@@ -4,8 +4,8 @@ Free public servers: do not use them for banking or private logins.
 
 ## V2Ray TLS (sing-box), SNI whatsapp.net
 
-- Last update: 2026-12-20 20:47 UTC
-- Candidates: 5115, tested: 4000, working: 2296 (+3 kept by grace period)
+- Last update: 2026-12-20 20:50 UTC
+- Candidates: 5115, tested: 4000, working: 2281 (+4 kept by grace period)
 - Published in main list: 200
 
 Main link: `https://raw.githubusercontent.com/nethmirageeganageonline-hash/wp-v2ry-nethil/main/v2ray-working-base64.txt`
