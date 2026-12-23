@@ -1,6 +1,6 @@
 {
  "candidates": 5710,
- "kept": 10,
+ "kept": 14,
  "note": "",
  "published": 200,
  "sources": [
@@ -59,6 +59,6 @@
  ],
  "tested": 4000,
  "title": "V2Ray TLS (sing-box), SNI whatsapp.net",
- "updated": "2026-12-23 11:32 UTC",
- "working": 2881
+ "updated": "2026-12-23 11:48 UTC",
+ "working": 2904
 }
