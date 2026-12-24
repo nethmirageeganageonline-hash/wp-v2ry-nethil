@@ -1,15 +1,15 @@
 {
- "candidates": 5181,
+ "candidates": 5193,
  "kept": 7,
  "note": "",
  "published": 200,
  "sources": [
   {
-   "new": 429,
+   "new": 428,
    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-US.txt"
   },
   {
-   "new": 106,
+   "new": 103,
    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-SG.txt"
   },
   {
@@ -25,23 +25,23 @@
    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-GB.txt"
   },
   {
-   "new": null,
+   "new": 0,
    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-NL.txt"
   },
   {
-   "new": 84,
+   "new": 86,
    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64.txt"
   },
   {
-   "new": 1000,
+   "new": 1011,
    "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/vless.txt"
   },
   {
-   "new": 3401,
+   "new": 3403,
    "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/vmess.txt"
   },
   {
-   "new": 143,
+   "new": 144,
    "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/trojan.txt"
   },
   {
@@ -59,6 +59,6 @@
  ],
  "tested": 4000,
  "title": "V2Ray TLS (sing-box), SNI whatsapp.net",
- "updated": "2026-12-24 19:03 UTC",
- "working": 2605
+ "updated": "2026-12-24 19:18 UTC",
+ "working": 2610
 }
