@@ -4,8 +4,8 @@ Free public servers: do not use them for banking or private logins.
 
 ## V2Ray TLS (sing-box), SNI whatsapp.net
 
-- Last update: 2026-12-25 09:17 UTC
-- Candidates: 6208, tested: 4000, working: 2751 (+4 kept by grace period)
+- Last update: 2026-12-25 09:32 UTC
+- Candidates: 6202, tested: 4000, working: 2708 (+14 kept by grace period)
 - Published in main list: 200
 
 Main link: `https://raw.githubusercontent.com/nethmirageeganageonline-hash/wp-v2ry-nethil/main/v2ray-working-base64.txt`
@@ -14,15 +14,15 @@ By country: [AE](https://raw.githubusercontent.com/nethmirageeganageonline-hash/
 
 | Source | New configs |
 |---|---|
-| https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-US.txt | 433 |
-| https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-SG.txt | 96 |
+| https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-US.txt | 415 |
+| https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-SG.txt | 102 |
 | https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-HK.txt | 18 |
 | https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-IN.txt | 0 |
 | https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-GB.txt | 0 |
 | https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-NL.txt | FAILED |
 | https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64.txt | 97 |
-| https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/vless.txt | 1883 |
-| https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/vmess.txt | 3542 |
+| https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/vless.txt | 1884 |
+| https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/vmess.txt | 3547 |
 | https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/trojan.txt | 139 |
 | https://raw.githubusercontent.com/barry-far/V2ray-Configs/main/Splitted-By-Protocol/vless.txt | FAILED |
 | https://raw.githubusercontent.com/barry-far/V2ray-Configs/main/Splitted-By-Protocol/vmess.txt | FAILED |
