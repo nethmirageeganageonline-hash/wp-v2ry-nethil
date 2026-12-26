@@ -4,8 +4,8 @@ Free public servers: do not use them for banking or private logins.
 
 ## V2Ray TLS (sing-box), SNI whatsapp.net
 
-- Last update: 2026-12-26 03:02 UTC
-- Candidates: 3770, tested: 3770, working: 1781 (+35 kept by grace period)
+- Last update: 2026-12-26 03:17 UTC
+- Candidates: 3850, tested: 3850, working: 1854 (+29 kept by grace period)
 - Published in main list: 200
 
 Main link: `https://raw.githubusercontent.com/nethmirageeganageonline-hash/wp-v2ry-nethil/main/v2ray-working-base64.txt`
@@ -21,8 +21,8 @@ By country: [AE](https://raw.githubusercontent.com/nethmirageeganageonline-hash/
 | https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-GB.txt | 0 |
 | https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-NL.txt | 0 |
 | https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64.txt | 101 |
-| https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/vless.txt | 1812 |
-| https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/vmess.txt | 1148 |
+| https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/vless.txt | 1821 |
+| https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/vmess.txt | 1219 |
 | https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/trojan.txt | 129 |
 | https://raw.githubusercontent.com/barry-far/V2ray-Configs/main/Splitted-By-Protocol/vless.txt | FAILED |
 | https://raw.githubusercontent.com/barry-far/V2ray-Configs/main/Splitted-By-Protocol/vmess.txt | FAILED |
